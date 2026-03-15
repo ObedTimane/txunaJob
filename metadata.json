@@ -1,0 +1,8 @@
+{
+  "name": "Txuna Job",
+  "description": "Plataforma para conectar técnicos profissionais com clientes em Moçambique.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
